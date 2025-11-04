@@ -1,0 +1,59 @@
+# depslib dependency file v1.0
+1760202205 source:d:\usuarios\marcos\programacion-unlam\topicos(cursada 3)\tp_reservashotel\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	"tp.h"
+
+1760202762 source:d:\usuarios\marcos\programacion-unlam\topicos(cursada 3)\tp_reservashotel\tp.c
+	"tp.h"
+
+1760202612 d:\usuarios\marcos\programacion-unlam\topicos(cursada 3)\tp_reservashotel\tp.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+
+1761103425 source:c:\key\faq\topicos de programacion\2025 segundo cuatri\tp_reservashotel\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	<windows.h>
+	"tp.h"
+
+1761104515 c:\key\faq\topicos de programacion\2025 segundo cuatri\tp_reservashotel\tp.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	<windows.h>
+
+1761104597 source:c:\key\faq\topicos de programacion\2025 segundo cuatri\tp_reservashotel\tp.c
+	"tp.h"
+
+1762279068 source:c:\users\tobias\desktop\tp_reservashotel\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	<windows.h>
+	"tp.h"
+
+1762280932 c:\users\tobias\desktop\tp_reservashotel\tp.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	<windows.h>
+
+1762281952 source:c:\users\tobias\desktop\tp_reservashotel\tp.c
+	"tp.h"
+

@@ -1,0 +1,11 @@
+=== AYUDA DEL SISTEMA ===
+
+A: Permite consultar si existe una reserva y ver todos sus detalles.
+B: Cancela una reserva existente cambiando su estado a 'Cancelada' y registrando la fecha en el archivo canceladas.bin.
+C: Genera el archivo checkins.txt con las reservas activas que tienen fecha de llegada igual a la actual.
+D: Genera el archivo checkouts.txt con las reservas que tienen fecha de salida igual a la actual.
+E: Muestra un reporte de ocupacion de habitaciones entre dos fechas ingresadas por el usuario, agrupadas por tipo.
+F: Permite registrar manualmente un check-in o un check-out.
+G: Lista las habitaciones que se liberaran al dia siguiente.
+H: Muestra este menu de ayuda con la descripcion de cada opcion.
+X: Sale del sistema.
